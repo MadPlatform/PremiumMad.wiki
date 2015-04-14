@@ -6,7 +6,6 @@
 |	项目KPI	|	ADPROJECT_KPI	|	001      	|	展示	|	Impressions	|
 |	项目KPI	|	ADPROJECT_KPI	|	002      	|	点击	|	Clicks	|
 
-
 								
 |	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
 |	活动状态	|	ADCAMPAIGN	|	001      	|	运行中	|	Activated	|
