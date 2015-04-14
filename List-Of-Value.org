@@ -1,0 +1,197 @@
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	项目状态	|	ADPROJECT	|	001      	|	运行中	|	Activated	|
+|	项目状态	|	ADPROJECT	|	002      	|	已结束	|	Close	|
+|	项目状态	|	ADPROJECT	|	003      	|	待运行	|	Prepared	|
+|	项目状态	|	ADPROJECT	|	004      	|	草稿	|	Draft	|
+|	项目KPI	|	ADPROJECT_KPI	|	001      	|	展示	|	Impressions	|
+|	项目KPI	|	ADPROJECT_KPI	|	002      	|	点击	|	Clicks	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	活动状态	|	ADCAMPAIGN	|	001      	|	运行中	|	Activated	|
+|	活动状态	|	ADCAMPAIGN	|	002      	|	已停止	|	Paused	|
+|	活动状态	|	ADCAMPAIGN	|	003      	|	已结束	|	Close	|
+|	活动状态	|	ADCAMPAIGN	|	004      	|	待运行	|	Prepared	|
+|	活动状态	|	ADCAMPAIGN	|	005      	|	草稿	|	Draft	|
+|	活动状态	|	ADCAMPAIGN	|	006      	|	无物料	|	No creative	|
+|	活动状态	|	ADCAMPAIGN	|	007      	|	物料审核中	|	Creative auditing	|
+|	活动状态	|	ADCAMPAIGN	|	008      	|	达到限制	|	Limited	|
+|	活动状态	|	ADCAMPAIGN	|	009      	|	完成	|	Finished	|
+|	活动购买模式	|	CAMPAIGN_TYPE	|	001      	|	优选购买	|	PDB	|
+|	活动购买模式	|	CAMPAIGN_TYPE	|	002      	|	广告网络	|	Network	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	频次控制	|	FREQUENCY	|	001      	|	展示频次控制	|	Cap on impressions	|
+|	频次控制	|	FREQUENCY	|	002      	|	点击频次控制	|	Cap on clicks	|
+|	频次控制周期	|	CYCLE_TYPE	|	001      	|	每天	|	per day	|
+|	频次控制周期	|	CYCLE_TYPE	|	002      	|	整个周期	|	for this campaign	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	消耗速率控制	|	VELOCITY	|	001      	|	匀速	|	Standard	|
+|	消耗速率控制	|	VELOCITY	|	002      	|	快速	|	Accelerated	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	监播类型	|	TRACKING_TYPE	|	001      	|	展示监播	|	Impression tracking	|
+|	监播类型	|	TRACKING_TYPE	|	002      	|	点击监播	|	Click tracking	|
+|	监播方案	|	TRACKING	|	001      	|	AdMaster	|	AdMaster	|
+|	监播方案	|	TRACKING	|	002      	|	秒针	|	Miaozhen	|
+|	监播方案	|	TRACKING	|	003      	|	尼尔森	|	Nielsen	|
+|	监播方案	|	TRACKING	|	004      	|	Doubleclick	|	Doubleclick	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	广告形式	|	ADTYPE	|	1	|	文字链	|	Text links	|
+|	广告形式	|	ADTYPE	|	2	|	Banner	|	Banner	|
+|	广告形式	|	ADTYPE	|	3	|	全屏	|	Full screen	|
+|	广告形式	|	ADTYPE	|	4	|	插页	|	Insert	|
+|	广告形式	|	ADTYPE	|	5	|	首页大图	|	Splash	|
+|	广告形式	|	ADTYPE	|	6	|	前贴片	|	Pre-Roll Video	|
+|	广告形式	|	ADTYPE	|	7	|	WAP	|	WAP	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	定向	|	TARGET	|	001      	|	时间定向	|	Time	|
+|	定向	|	TARGET	|	002      	|	地域定向	|	Locations	|
+|	定向	|	TARGET	|	003      	|	终端定向	|	Devices	|
+|	定向	|	TARGET	|	004      	|	运营商定向	|	Operators	|
+|	定向	|	TARGET	|	005      	|	上网方式定向	|	Mobile networks	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	终端定向	|	OS	|	0	|	Mobile（Android）	|	Mobile（Android）	|
+|	终端定向	|	OS	|	1	|	Mobile（iOS）	|	Mobile（iOS）	|
+|	终端定向	|	OS	|	2	|	Mobile（WP）	|	Mobile（WP）	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	运营商定向	|	ISP	|	1	|	中国移动	|	China Mobile	|
+|	运营商定向	|	ISP	|	2	|	中国联通	|	China Unicom	|
+|	运营商定向	|	ISP	|	3	|	中国电信	|	China Telecom	|
+|	运营商定向	|	ISP	|	0	|	其他	|	Others	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	上网方式定向	|	NETWORK	|	1	|	WIFI	|	WIFI	|
+|	上网方式定向	|	NETWORK	|	2	|	2G	|	2G	|
+|	上网方式定向	|	NETWORK	|	3	|	3G	|	3G	|
+|	上网方式定向	|	NETWORK	|	4	|	4G	|	4G	|
+|	上网方式定向	|	NETWORK	|	0	|	其它	|	Others	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	城市/省份	|	LOCATION_TYPE	|	001      	|	城市	|	City	|
+|	城市/省份	|	LOCATION_TYPE	|	002      	|	省份	|	Province	|
+|	区域	|	LOCATION_AREA	|	001      	|	东北	|	Northeast China	|
+|	区域	|	LOCATION_AREA	|	002      	|	华东	|	East China	|
+|	区域	|	LOCATION_AREA	|	003      	|	华中	|	Central China	|
+|	区域	|	LOCATION_AREA	|	004      	|	西南	|	Southwest China	|
+|	区域	|	LOCATION_AREA	|	005      	|	西北	|	Northwest China	|
+|	区域	|	LOCATION_AREA	|	006      	|	华南	|	South China	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	媒体状态	|	ADMEDIA	|	001      	|	已启用	|	Activated	|
+|	媒体状态	|	ADMEDIA	|	002      	|	已暂停	|	Paused	|
+|	媒体类型	|	MEDIA_TYPE	|	001      	|	供应方平台	|	Network	|
+|	媒体类型	|	MEDIA_TYPE	|	002      	|	HeroAPP	|	HeroAPP	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	1	|	报刊杂志	|	Newsstand	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	2	|	财务	|	Finance	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	3	|	参考	|	Reference	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	4	|	导航	|	Catalogs	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	5	|	工具	|	Utilities	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	6	|	健康健美	|	Health & Fitness	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	7	|	教育	|	Education	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	8	|	旅行	|	Travel	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	9	|	美食佳饮	|	Food & Drink	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	10	|	娱乐	|	Enterainment	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	11	|	商业	|	Business	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	12	|	商品指南	|	Navigation	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	13	|	社交	|	Social Nerworking	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	14	|	摄影与录像	|	Photo & Viedo	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	15	|	生活	|	Lifestyle	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	16	|	体育	|	Sports	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	17	|	天气	|	Weather	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	18	|	图书	|	Books	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	19	|	效率	|	Productivity	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	20	|	新闻	|	News	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	21	|	医疗	|	Medical	|
+|	媒体属性	|	MEDIA_ATTRIBUTE	|	22	|	音乐	|	Music	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	广告位状态	|	ADSPACE	|	001      	|	已启用	|	Activated	|
+|	广告位状态	|	ADSPACE	|	002      	|	已暂停	|	Paused	|
+|	广告位接入方式	|	ADSPACE_ACCESS	|	001      	|	API	|	API	|
+|	广告位接入方式	|	ADSPACE_ACCESS	|	002      	|	人工下单	|	Manual	|
+|	广告位计费模式	|	ADSPACE_METRIC	|	1	|	CPM	|	CPM	|
+|	广告位计费模式	|	ADSPACE_METRIC	|	2	|	CPC	|	CPC	|
+|	广告位计费模式	|	ADSPACE_METRIC	|	4	|	CPD	|	CPD	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	广告位尺寸	|	ADSPACE_SIZE	|	000      	|	自定义 	|	Customizing	|
+|	广告位尺寸	|	ADSPACE_SIZE	|	001      	|	936*120 	|	936*120 	|
+|	广告位尺寸	|	ADSPACE_SIZE	|	002      	|	640*228 	|	640*228 	|
+|	广告位尺寸	|	ADSPACE_SIZE	|	003      	|	640*1136 	|	640*1136 	|
+|	广告位尺寸	|	ADSPACE_SIZE	|	004      	|	640*100 	|	640*100 	|
+|	广告位尺寸	|	ADSPACE_SIZE	|	005      	|	600*500 	|	600*500 	|
+|	广告位尺寸	|	ADSPACE_SIZE	|	006      	|	560*750 	|	560*750 	|
+|	广告位尺寸	|	ADSPACE_SIZE	|	007      	|	480*800 	|	480*800 	|
+|	广告位尺寸	|	ADSPACE_SIZE	|	008      	|	480*700 	|	480*700 	|
+|	广告位尺寸	|	ADSPACE_SIZE	|	009      	|	1920*1080 	|	1920*1080 	|
+|	广告位尺寸	|	ADSPACE_SIZE	|	010      	|	160*130 	|	160*130 	|
+|	广告位尺寸	|	ADSPACE_SIZE	|	011      	|	1456*180 	|	1456*180 	|
+|	广告位尺寸	|	ADSPACE_SIZE	|	012      	|	1280*200 	|	1280*200 	|
+|	广告位尺寸	|	ADSPACE_SIZE	|	013      	|	1080*418 	|	1080*418 	|
+|	广告位尺寸	|	ADSPACE_SIZE	|	014      	|	1080*300 	|	1080*300 	|
+|	广告位尺寸	|	ADSPACE_SIZE	|	015      	|	1080*1598 	|	1080*1598 	|
+|	广告位尺寸	|	ADSPACE_SIZE	|	016      	|	720*1024 	|	720*1024 	|
+							
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	物料审核状态	|	MATERIAL_AUDIT_STATUS	|	001      	|	待审核	|	To be varified	|
+|	物料审核状态	|	MATERIAL_AUDIT_STATUS	|	002      	|	审核通过	|	Passed	|
+|	物料审核状态	|	MATERIAL_AUDIT_STATUS	|	003      	|	审核拒绝	|	denied	|
+|	物料审核方式	|	MATERIAL_AUDIT_TYPE	|	001      	|	人工审核	|	Manual Verification	|
+|	物料审核方式	|	MATERIAL_AUDIT_TYPE	|	002      	|	自动审核	|	Auto Verification	|
+|	物料类型	|	MATERIAL_TYPE	|	001      	|	图片	|	Picture	|
+|	物料类型	|	MATERIAL_TYPE	|	002      	|	视频	|	Video	|
+|	物料类型	|	MATERIAL_TYPE	|	003      	|	zip	|	zip	|
+|	物料格式	|	MATERIAL_FORMAT	|	001      	|	jpg	|	jpg	|
+|	物料格式	|	MATERIAL_FORMAT	|	002      	|	png	|	png	|
+|	物料格式	|	MATERIAL_FORMAT	|	003      	|	gif	|	gif	|
+|	物料格式	|	MATERIAL_FORMAT	|	004      	|	zip	|	zip	|
+|	物料格式	|	MATERIAL_FORMAT	|	005      	|	mp4	|	mp4	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	帐户状态	|	ACCOUNT	|	001      	|	锁定	|	Locked	|
+|	帐户状态	|	ACCOUNT	|	002      	|	启用	|	Activated	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	导入报表	|	REPORT	|	001      	|	MadHouse报表	|	Madhouse	|
+|	导入报表	|	REPORT	|	002      	|	AdMaster报表	|	AdMaster	|
+|	导入报表	|	REPORT	|	003      	|	秒针报表	|	Miaozhen	|
+|	导入报表	|	REPORT	|	004      	|	尼尔森报表	|	Nielsen	|
+|	导入报表	|	REPORT	|	005      	|	doubleclick报表	|	Doubleclick	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	图表类型	|	CHART_TYPE	|	001      	|	展示	|	Impressions	|
+|	图表类型	|	CHART_TYPE	|	002      	|	点击	|	Clicks	|
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	行业	|	INDUSTRY	|	001      	|	汽车	|	Auto	|
+|	行业	|	INDUSTRY	|	002      	|	电信	|	Telecom	|
+|	行业	|	INDUSTRY	|	003      	|	手机/电脑	|	Mobile/PC	|
+|	行业	|	INDUSTRY	|	004      	|	数码/家电	|	Digital/Appliance	|
+|	行业	|	INDUSTRY	|	005      	|	化妆品	|	Toiletry	|
+|	行业	|	INDUSTRY	|	006      	|	快消品/居家	|	FMCG	|
+|	行业	|	INDUSTRY	|	007      	|	金融/保险	|	Finance & Insurance	|
+|	行业	|	INDUSTRY	|	008      	|	连锁业/百货	|	Retail	|
+|	行业	|	INDUSTRY	|	009      	|	酒店与航空	|	Hotel & Airlines	|
+|	行业	|	INDUSTRY	|	010      	|	服饰/鞋业	|	Apparel	|
+|	行业	|	INDUSTRY	|	011      	|	运动/器材	|	Sports/Sporting Goods	|
+|	行业	|	INDUSTRY	|	012      	|	教育学习业	|	Education	|
+|	行业	|	INDUSTRY	|	013      	|	烟酒	|	Cigarette & Liquor	|
+|	行业	|	INDUSTRY	|	014      	|	医疗/医药	|	Medical	|
+|	行业	|	INDUSTRY	|	015      	|	奢侈品	|	Luxury Goods	|
+|	行业	|	INDUSTRY	|	016      	|	游戏业	|	Game	|
+|	行业	|	INDUSTRY	|	017      	|	行业网站	|	Industry Website	|
+|	行业	|	INDUSTRY	|	018      	|	行业应用下载	|	Industry APP	|
+|	行业	|	INDUSTRY	|	019      	|	其他	|	Others	|
+										
+										
+|	功能模块	|	CODE	|	KEY	|	中文	|	英文	|
+|	消息状态	|	MESSAGE_STATUS	|	000      	|	未读	|	Unread	|
+|	消息状态	|	MESSAGE_STATUS	|	001      	|	已读	|	Read	|
